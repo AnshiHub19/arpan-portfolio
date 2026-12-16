@@ -13,8 +13,6 @@ Open `index.html` in a browser.
 
 ## Before publishing
 - Confirm the profile image is approved by Arpan.
-- Add Arpan's LinkedIn URL if he wants it displayed.
-- Add the individual GitHub repository URLs for CodeRoom, 100-Day DSA Platform and CampusCare when available.
 - Resume details such as contest ratings are represented as stated in the supplied resume and may change over time.
 
 No build command or package installation is required.
